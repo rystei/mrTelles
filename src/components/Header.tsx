@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Menu, X } from 'lucide-react';
+import { publicImage } from '../data/site';
 
 const links = [
   { label: 'Início', href: '#inicio' },
@@ -31,7 +32,8 @@ export default function Header() {
     <header className="site-header">
       <div className="header-inner container">
         <a className="brand" href="#inicio" aria-label="MR TELLES — início" onClick={close}>
-          <img src="/images/Logo_Final.png" alt="" width="54" height="54" />
+          <img src={publicImage('images/Logo_Final.png')} alt="" width="54" height="54" />
+          
           <span>
             <strong>MR TELLES</strong>
             <small>SOCIEDADE INDIVIDUAL DE ADVOCACIA</small>

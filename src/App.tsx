@@ -297,7 +297,9 @@ function App() {
         </div>
         <div className="container footer-bottom">
           <span>© {new Date().getFullYear()} {office.legalName}.</span>
-          <a href="/politica-de-privacidade/">Política de Privacidade</a>
+          <a href={`${import.meta.env.BASE_URL}politica-de-privacidade/`}>
+            Política de Privacidade
+          </a>
           <span>Conteúdo institucional. Consulte o escritório para informações.</span>
         </div>
       </footer>

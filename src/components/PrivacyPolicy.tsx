@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { ArrowLeft, ExternalLink, ShieldCheck } from 'lucide-react';
 import AccessibilityWidget from './AccessibilityWidget';
-import { office } from '../data/site';
+import { office, publicImage } from '../data/site';
 
 export default function PrivacyPolicy() {
   useEffect(() => {
@@ -15,7 +15,7 @@ export default function PrivacyPolicy() {
       <a className="skip-link" href="#privacy-main">Pular para o conteúdo principal</a>
       <header className="privacy-header">
         <a className="privacy-brand" href="/" aria-label="Voltar ao site MR TELLES">
-          <img src="/images/Logo_Final.png" alt="" width="48" height="48" />
+          <img src={publicImage('images/Logo_Final.png')} alt="" width="48" height="48" />
           <span>
             <strong>MR TELLES</strong>
             <small>SOCIEDADE INDIVIDUAL DE ADVOCACIA</small>

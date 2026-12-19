@@ -14,14 +14,14 @@ export default function PrivacyPolicy() {
     <div className="privacy-page">
       <a className="skip-link" href="#privacy-main">Pular para o conteúdo principal</a>
       <header className="privacy-header">
-        <a className="privacy-brand" href="/" aria-label="Voltar ao site MR TELLES">
+        <a className="privacy-brand" href={import.meta.env.BASE_URL} aria-label="Voltar ao site MR TELLES">
           <img src={publicImage('images/Logo_Final.png')} alt="" width="48" height="48" />
           <span>
             <strong>MR TELLES</strong>
             <small>SOCIEDADE INDIVIDUAL DE ADVOCACIA</small>
           </span>
         </a>
-        <a className="privacy-back-link" href="/">
+        <a className="privacy-back-link" href={import.meta.env.BASE_URL}>
           <ArrowLeft size={16} aria-hidden="true" /> Voltar ao site
         </a>
       </header>
@@ -199,7 +199,7 @@ export default function PrivacyPolicy() {
 
       <footer className="privacy-footer">
         <span>© {new Date().getFullYear()} {office.legalName}.</span>
-        <a href="/" aria-label="Voltar à página inicial"><ExternalLink size={14} aria-hidden="true" /> Site institucional</a>
+        <a href={import.meta.env.BASE_URL} aria-label="Voltar à página inicial"><ExternalLink size={14} aria-hidden="true" /> Site institucional</a>
       </footer>
     </div>
   );

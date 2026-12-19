@@ -15,7 +15,7 @@ import {
 import AccessibilityWidget from './components/AccessibilityWidget';
 import Header from './components/Header';
 import SectionHeading from './components/SectionHeading';
-import { office, practiceAreas, WHATSAPP_URL } from './data/site';
+import { office, practiceAreas, WHATSAPP_URL, publicImage } from './data/site';
 
 type PracticeArea = (typeof practiceAreas)[number];
 
@@ -148,7 +148,7 @@ function App() {
             </div>
             <div className="intro-visual">
               <img
-                src="/images/banner-2.jpg"
+                src={publicImage('images/banner-2.jpg')}
                 alt="Ambiente institucional utilizado na apresentação do escritório"
                 loading="lazy"
                 width="740"
@@ -279,7 +279,12 @@ function App() {
       <footer className="footer">
         <div className="container footer-main">
           <a className="footer-brand" href="#inicio">
-            <img src="/images/Logo_Final.png" alt="" width="58" height="58" />
+            <img
+            src={publicImage('images/Logo_Final.png')}
+            alt="MR Telles Sociedade Individual de Advocacia"
+            width="58"
+            height="58"
+          />  
             <span><strong>MR TELLES</strong><small>SOCIEDADE INDIVIDUAL DE ADVOCACIA</small></span>
           </a>
           <p>Atuação jurídica com responsabilidade,<br />clareza e atenção.</p>

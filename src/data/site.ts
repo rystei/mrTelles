@@ -38,11 +38,14 @@ export const office = {
   whatsappConfirmed: false,
 } as const;
 
+export const publicImage = (path: string) =>
+  `${import.meta.env.BASE_URL}${path}`;
+
 export const practiceAreas = [
   {
     number: '01',
     title: 'Direito Civil',
-    image: '/images/divorcio.jpg',
+    image: publicImage('images/divorcio.jpg'),
     description:
       'Atuação em questões contratuais, patrimoniais e de responsabilidade civil, com análise das particularidades de cada situação.',
     detail:
@@ -51,7 +54,7 @@ export const practiceAreas = [
   {
     number: '02',
     title: 'Direito Previdenciário',
-    image: '/images/aposentadoria.jpg',
+    image: publicImage('images/aposentadoria.jpg'),
     description:
       'Orientação jurídica em requerimentos, revisões e questões relacionadas aos benefícios previdenciários.',
     detail:
@@ -60,7 +63,7 @@ export const practiceAreas = [
   {
     number: '03',
     title: 'Direito de Família',
-    image: '/images/familia.jpg',
+    image: publicImage('images/familia.jpg'),
     description:
       'Atuação em questões familiares, com atendimento individualizado, discrição e respeito às particularidades de cada caso.',
     detail:
@@ -69,7 +72,7 @@ export const practiceAreas = [
   {
     number: '04',
     title: 'Direito Trabalhista',
-    image: '/images/trabalhista.jpg',
+    image: publicImage('images/trabalhista.jpg'),
     description:
       'Orientação jurídica em questões relacionadas aos direitos e deveres nas relações de trabalho.',
     detail:
